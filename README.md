@@ -119,19 +119,6 @@ streamlit run dashboard.py
 
 ---
 
-## 📷 Screenshots
-
-### Dashboard Overview
-(Add Screenshot Here)
-
-### Sales Analysis
-(Add Screenshot Here)
-
-### Regional Analysis
-(Add Screenshot Here)
-
----
-
 ## 📈 Future Improvements
 - Real-time churn prediction system
 - AI-based customer recommendations
