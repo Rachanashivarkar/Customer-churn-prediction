@@ -6,4 +6,3 @@ seaborn
 streamlit
 plotly
 joblib
-xgboost==1.7.6
